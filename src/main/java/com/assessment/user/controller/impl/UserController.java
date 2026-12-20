@@ -1,4 +1,4 @@
-package com.assessment.user.controller;
+package com.assessment.user.controller.impl;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
